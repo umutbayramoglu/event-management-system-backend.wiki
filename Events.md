@@ -59,7 +59,7 @@ All event objects have the following fields.
 GET /events/{eventId}
 ```
 
-Returns [event](https://github.com/umutbayramoglu/event-management-system/wiki/Events#event-structure) object for given event id.
+Returns [event](#event-structure) object for given event id.
 
 
 ### Update Event
@@ -92,7 +92,7 @@ Create new event with event object. Returns OK (200) as HTTP status on success.
 GET /events/{eventId}/participants
 ```
 
-Returns set of [users](https://github.com/umutbayramoglu/event-management-system/wiki/API-Documentation#users) who participated in event with given id.
+Returns set of [users](#users) who participated in event with given id.
 
 ### Check If User Participated The Event Or Not.
 ```
