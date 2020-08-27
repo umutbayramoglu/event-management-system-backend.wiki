@@ -15,7 +15,7 @@ All user objects have the following fields.
 | created_events | set of [event](https://github.com/umutbayramoglu/event-management-system-backend/wiki/Events#event-structure)|  Created event by the user
 | questions | set of [event user question]() | Questions asked by the user
 | event_questionnaire_selection | set of [event questionnaire selection]() | Selections made by the user for the event questionnaire question.
-| user_events | set of [userEvent]() | An userEvent object matches user and events that user participated in. It also includes the participation date.
+| user_events | set of [userEvent]() | An userEvent object matches user with events that user participated in. It also includes the participation date.
 
 
 
