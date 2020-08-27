@@ -53,10 +53,10 @@ All user objects have the following fields.
 
 ## User Endpoints
 
-### Get Event
+### Get Authenticated User
 
 ```
-GET /events/{eventId}
+GET /profile
 ```
 
-Returns [event](#event-structure) object for given event id.
+Returns authenticated [user](#user-structure) object.
