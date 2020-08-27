@@ -60,3 +60,12 @@ GET /profile
 ```
 
 Returns authenticated [user](#user-structure) object.
+
+### Get Created Events by the User
+
+```
+GET /users/{username}/events
+```
+
+Returns set of [events](https://github.com/umutbayramoglu/event-management-system-backend/wiki/Events#event-structure) created by the user with given username.
+
