@@ -18,8 +18,7 @@ All event objects have the following fields.
 | poll       | [poll](#DOCS_RESOURCES_USER/user-object)                                                           | Event's associated poll.                                            |
 | location | string  | Event location                                            |
 | language      | string | Event language |
-| has_registration_question| boolean| Event language |
-| language      | string | Event language |
+| has_registration_question| boolean| Whether event has specific registration questions. |
 | registration_form_questions| set of [registration form question](#DOCS_RESOURCES_USER/user-object)                                                           | Event's associated registration form questions. 
 
 ### Sample Event JSON Object
